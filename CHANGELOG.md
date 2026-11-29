@@ -6,6 +6,16 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md)
 
+## 26.11.29.103
+
+### Fixed
+
+- Android: commands in the phone menu, including New Host, now run only after
+  the menu has closed, so an open drawer can no longer reject them.
+- Port forwarding: a tunnel tab has a Disconnect button, and the tab menu has a
+  Disconnect item. Both end the SSH session without closing the tab; Reconnect
+  starts the forward rules that were running again.
+
 ## 26.11.27.102
 
 ### Added
