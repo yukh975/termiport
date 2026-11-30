@@ -6,6 +6,14 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md)
 
+## 26.11.30.104
+
+### Improved
+
+- Terminal selections remain clearly visible when focused or unfocused. Homebrew
+  uses lighter blues, and terminal text automatically meets a minimum contrast
+  ratio of 4.5 while retaining colors.
+
 ## 26.11.29.103
 
 ### Fixed
