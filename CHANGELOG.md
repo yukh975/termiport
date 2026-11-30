@@ -6,6 +6,14 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md)
 
+## 26.11.30.105
+
+### Changed
+
+- Android now uses the system keyboard in terminals and forms instead of the
+  built-in letter pad. Terminal text goes through the native IME bridge; the
+  terminal reserves space for the keyboard.
+
 ## 26.11.30.104
 
 ### Improved
