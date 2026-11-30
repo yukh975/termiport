@@ -6,6 +6,13 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md)
 
+## 26.11.30.106
+
+### Fixed
+
+- Android terminal history scrolls with finger swipes while the system keyboard
+  is open or hidden. Only taps open the keyboard; swipes do not send shell keys.
+
 ## 26.11.30.105
 
 ### Changed
