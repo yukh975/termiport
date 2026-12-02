@@ -6,6 +6,19 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md)
 
+## 26.12.2.107
+
+### Added
+
+- Android terminals have a compact Esc, Tab, Ctrl, Alt and arrow-key bar alongside
+  the system keyboard. Keys preserve IME focus and work while the keyboard is hidden.
+
+### Fixed
+
+- Password visibility buttons now cover SSH and keyboard-interactive prompts,
+  key passphrases, PINs, host defaults, backup passwords and security setup forms.
+  Revealing a secret preserves its value; disabled fields hide it again.
+
 ## 26.11.30.106
 
 ### Fixed
