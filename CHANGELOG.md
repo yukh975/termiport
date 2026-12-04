@@ -6,6 +6,25 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md)
 
+## 26.12.4.108
+
+### Added
+
+- Save frequently used commands as snippets and run them on selected SSH hosts.
+  Each host opens a separate tab with its output. Snippets sync with the vault and
+  are included in encrypted backups.
+- Android can upload and download SFTP files in a folder chosen through the system
+  picker. The picker also lets TermiPort open imports, keys, backups, and settings.
+- Android supports USB serial adapters and can share serial logs through the system
+  share sheet.
+- An optional Security setting opens the encrypted vault on this device without a
+  password or key prompt. The setting is off by default.
+- The website has a release history in English and Russian.
+
+### Fixed
+
+- Changing the terminal font size keeps Settings headings at their usual size.
+
 ## 26.12.2.107
 
 ### Added
