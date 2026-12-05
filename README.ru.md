@@ -1,9 +1,8 @@
 # TermiPort
 
-TermiPort — терминал и SSH-клиент для **macOS, Windows, Linux и Android**.
+TermiPort — терминал и SSH-клиент для **macOS, Windows, Linux, Android, iPhone и iPad**.
 Хосты, ключи и настройки подключений хранятся в зашифрованном хранилище на
 устройстве. Синхронизацию со сквозным шифрованием можно включить по желанию.
-Версия для iOS запланирована.
 
 [Сайт](https://termiport.com/ru/) · [Документация](https://termiport.com/ru/docs/) · [English version](README.md)
 
@@ -16,16 +15,17 @@ TermiPort — терминал и SSH-клиент для **macOS, Windows, Linu
 - **Windows** — 64-разрядный установщик для Windows 10 (1709 и новее) и Windows 11.
 - **Linux x86_64** — DEB для Debian и Ubuntu, RPM для ALT p11 и Sisyphus или AppImage.
 - **Android 9 и новее** — APK для arm64. Для открытия хранилища по отпечатку нужен Android 12 или новее.
+- **iOS и iPadOS 16 и новее** — неподписанный IPA. [Установка и обновление через AltStore Classic или Sideloadly](https://termiport.com/ru/docs/install.html#ios).
 
 [Установка и первое подключение](https://termiport.com/ru/docs/install.html) · [История версий](https://termiport.com/ru/changelog/)
 
 ## Возможности
 
 - SSH: хосты, группы, ключи, jump-хосты, known hosts, автоматическое переподключение
-- Ключи: файловые, в Secure Enclave с Touch ID, аппаратные FIDO2
+- Ключи: файловые, в Secure Enclave с Face ID или Touch ID, аппаратные FIDO2
 - Проброс агента через встроенный агент
 - Проброс портов: локальный, удалённый, динамический (SOCKS)
-- SFTP с очередью передач и доступом к папкам, выбранным через системный диалог Android
+- SFTP с очередью передач и доступом к папкам, выбранным через системный диалог Android или приложение «Файлы» на iOS
 - Локальный терминал и последовательные порты, в том числе через USB-OTG на Android
 - Сниппеты для сохранения команд и запуска на выбранных SSH-хостах
 - Импорт из OpenSSH, PuTTY, KiTTY, SecureCRT, MobaXterm, Tabby и CSV, а на macOS также из Termius
