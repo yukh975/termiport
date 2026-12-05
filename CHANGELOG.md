@@ -6,6 +6,14 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.5.110
+
+### Added
+
+- Teams — Share SSH hosts and snippets with members of a licensed Team or Enterprise organization. Each member connects with their own key or password.
+- The portal now supports organization invitations with a role. Invitations can be accepted, declined or revoked.
+- The website and portal now support Simplified Chinese. A private feedback form is available on the website.
+
 ## 26.12.5.109
 
 ### Added
