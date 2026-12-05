@@ -34,6 +34,7 @@ TermiPort 是一款支持 **macOS、Windows、Linux、Android、iPhone 和 iPad*
 - 本地、远程和动态端口转发（SOCKS）。
 - SFTP 传输队列，以及通过 Android 系统选择器或 iOS“文件”应用选择的文件夹。
 - 本地终端和串口连接，包括 Android USB-OTG 串口。
+- [Teams](https://termiport.com/zh/docs/portal.html#teams) — 拥有 Team 或 Enterprise 许可证的组织成员可以共享 SSH 主机和命令片段。每个人使用自己的密钥或密码连接。
 - 保存命令片段并在选定的 SSH 主机上运行。
 - 从 OpenSSH、PuTTY、KiTTY、SecureCRT、MobaXterm、Tabby 和 CSV 导入。macOS 还支持从 Termius 导入。
 - 端到端加密同步，可[自行部署服务器和门户](https://termiport.com/zh/docs/server.html)。
