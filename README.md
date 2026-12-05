@@ -1,8 +1,8 @@
 # TermiPort
 
-TermiPort is a terminal and SSH client for **macOS, Windows, Linux, and Android**.
+TermiPort is a terminal and SSH client for **macOS, Windows, Linux, Android, iPhone, and iPad**.
 It stores hosts, keys, and connection settings in an encrypted vault on your
-device. End-to-end encrypted sync is optional. An iOS app is planned.
+device. End-to-end encrypted sync is optional.
 
 [Website](https://termiport.com/) · [Documentation](https://termiport.com/docs/) · [Версия на русском](README.ru.md)
 
@@ -15,6 +15,7 @@ or the [download page](https://termiport.com/#download).
 - **Windows** — 64-bit installer for Windows 10 (1709 or later) and Windows 11.
 - **Linux x86_64** — DEB for Debian and Ubuntu, RPM for ALT p11 and Sisyphus, or AppImage.
 - **Android 9 or later** — arm64 APK. Fingerprint unlock requires Android 12 or later.
+- **iOS and iPadOS 16 or later** — unsigned IPA. [Install and update using AltStore Classic or Sideloadly](https://termiport.com/docs/install.html#ios).
 
 [Installation and first connection](https://termiport.com/docs/install.html) · [Release notes](https://termiport.com/changelog/)
 
@@ -24,7 +25,7 @@ or the [download page](https://termiport.com/#download).
 - Keys: file keys, Secure Enclave keys with Touch ID, FIDO2 security keys
 - Agent forwarding through a built-in agent
 - Port forwarding: local, remote, dynamic (SOCKS)
-- SFTP with a transfer queue and support for folders selected through Android’s system picker
+- SFTP with a transfer queue and support for folders selected through Android’s system picker or Files on iOS
 - Local terminal and serial connections, including USB-OTG serial on Android
 - Snippets for saving commands and running them on selected SSH hosts
 - Import from OpenSSH, PuTTY, KiTTY, SecureCRT, MobaXterm, Tabby, CSV, and Termius on macOS
