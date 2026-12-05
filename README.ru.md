@@ -15,7 +15,7 @@ TermiPort — терминал и SSH-клиент для **macOS, Windows, Linu
 - **Windows** — 64-разрядный установщик для Windows 10 (1709 и новее) и Windows 11.
 - **Linux x86_64** — DEB для Debian и Ubuntu, RPM для ALT p11 и Sisyphus или AppImage.
 - **Android 9 и новее** — APK для arm64. Для открытия хранилища по отпечатку нужен Android 12 или новее.
-- **iOS и iPadOS 16 и новее** — неподписанный IPA. [Установка и обновление через AltStore Classic или Sideloadly](https://termiport.com/ru/docs/install.html#ios).
+- **iOS и iPadOS 16 и новее** — неподписанный IPA **для тестирования**. Приложение может работать нестабильно. [Установка и обновление через AltStore Classic или Sideloadly](https://termiport.com/ru/docs/install.html#ios).
 
 [Установка и первое подключение](https://termiport.com/ru/docs/install.html) · [История версий](https://termiport.com/ru/changelog/)
 
