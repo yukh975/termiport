@@ -37,6 +37,7 @@ or the [download page](https://termiport.com/#download).
 - Port forwarding: local, remote, dynamic (SOCKS)
 - SFTP with a transfer queue and support for folders selected through Android’s system picker or Files on iOS
 - Local terminal and serial connections, including USB-OTG serial on Android
+- [Teams](https://termiport.com/docs/portal.html#teams) — Share SSH hosts and snippets with members of a licensed Team or Enterprise organization. Each member connects with their own key or password.
 - Snippets for saving commands and running them on selected SSH hosts
 - Import from OpenSSH, PuTTY, KiTTY, SecureCRT, MobaXterm, Tabby, CSV, and Termius on macOS
 - End-to-end encrypted sync, with an option to host your own sync server
