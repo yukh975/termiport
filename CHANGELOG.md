@@ -4,7 +4,7 @@ All notable changes to TermiPort, newest first. Format based on
 [Keep a Changelog](https://keepachangelog.com/); versions are
 `YY.M.D.N`.
 
-🇷🇺 [Версия на русском](CHANGELOG.ru.md)
+🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
 ## 26.12.5.109
 
@@ -848,7 +848,7 @@ All notable changes to TermiPort, newest first. Format based on
 ### Changed
 
 - The About window links to termiport.com, and sync setup offers
-  `sync.termiport.com` as the server.
+  the official TermiPort server.
 - Termius is a source in the Import dialog, with the same preview, Skip,
   Update or Copy for hosts that are already saved, and Put into. Saved
   passwords come only with Also import saved passwords, which is off by

@@ -4,7 +4,7 @@
 [Keep a Changelog](https://keepachangelog.com/), версии —
 `YY.M.D.N`.
 
-🇬🇧 [English version](CHANGELOG.md)
+🇬🇧 [English version](CHANGELOG.md) · [简体中文](CHANGELOG.zh.md)
 
 ## 26.12.5.109
 
@@ -853,7 +853,7 @@
 ### Изменено
 
 - Окно «О программе» ссылается на termiport.com, настройка синхронизации
-  предлагает сервер `sync.termiport.com`.
+  предлагает официальный сервер TermiPort.
 - Termius стал источником в диалоге импорта: тот же предпросмотр, Skip,
   Update или Copy для уже сохранённых хостов и Put into. Сохранённые
   пароли переносятся только с Also import saved passwords, по умолчанию

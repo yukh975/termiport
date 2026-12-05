@@ -4,7 +4,7 @@ TermiPort is a terminal and SSH client for **macOS, Windows, Linux, Android, iPh
 It stores hosts, keys, and connection settings in an encrypted vault on your
 device. End-to-end encrypted sync is optional.
 
-[Website](https://termiport.com/) · [Documentation](https://termiport.com/docs/) · [Версия на русском](README.ru.md)
+[Website](https://termiport.com/) · [Documentation](https://termiport.com/docs/) · [Версия на русском](README.ru.md) · [简体中文](README.zh.md)
 
 ## Help test TermiPort
 
@@ -14,7 +14,7 @@ To qualify, regularly try new releases and share specific feedback on what you t
 
 We welcome testers on every platform, especially iPhone and iPad. Try connecting to a test server over SSH, transferring a file with SFTP, or running a snippet. Tell us what worked and where you got stuck.
 
-[Join the testing program](https://yukh.net/en/) by telling us which devices you use. Report bugs in [GitHub Issues](https://github.com/yukh975/termiport/issues). Keep passwords, private keys and server addresses out of public reports.
+[GitHub Issues](https://github.com/yukh975/termiport/issues) is the best place to volunteer, share test results or report bugs. For private questions or if you don’t use GitHub, use the [feedback form](https://termiport.com/feedback/?topic=testing). Never publish passwords, private keys or server addresses.
 
 ## Download
 

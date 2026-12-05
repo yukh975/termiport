@@ -1,0 +1,70 @@
+# TermiPort
+
+TermiPort 是一款支持 **macOS、Windows、Linux、Android、iPhone 和 iPad** 的终端与 SSH 客户端。主机、密钥和连接设置保存在设备上的加密保险库中。你可以按需开启端到端加密同步。
+
+[官网](https://termiport.com/zh/) · [使用文档](https://termiport.com/zh/docs/) · [版本历史](CHANGELOG.zh.md) · [English](README.md) · [Русский](README.ru.md)
+
+## 参与 TermiPort 测试
+
+**积极参与测试的用户可终身免费使用 TermiPort 的全部功能，不受限制。**
+
+请定期试用新版本，反馈你使用的设备、测试内容和实际结果。即使没有发现问题，测试报告也很有价值。仅报名不会获得这项权益。
+
+我们欢迎所有平台的测试者，尤其是 iPhone 和 iPad 用户。可以尝试通过 SSH 连接测试服务器、用 SFTP 传输文件，或在多台主机上运行命令片段。也欢迎告诉我们哪些操作不够直观。
+
+请优先通过 [GitHub Issues](https://github.com/yukh975/termiport/issues) 申请参与测试、分享结果或报告问题。如需私下联系或不使用 GitHub，请使用[反馈表单](https://termiport.com/zh/feedback/?topic=testing)。请勿公开密码、私钥或服务器地址。
+
+## 下载
+
+从 [GitHub Releases](https://github.com/yukh975/termiport/releases/latest) 或[官网下载页](https://termiport.com/zh/#download)获取最新版本。
+
+- **macOS 13.3 及以上版本** — 提供适用于 Apple 芯片和 Intel 处理器的 DMG。
+- **Windows** — 适用于 Windows 10 1709 及以上版本和 Windows 11 的 64 位安装程序。
+- **Linux x86_64** — Debian 和 Ubuntu 使用 DEB，ALT p11 和 Sisyphus 使用 RPM，其他发行版可使用 AppImage。
+- **Android 9 及以上版本** — arm64 APK。指纹解锁需要 Android 12 或更高版本。
+- **iOS 和 iPadOS 16 及以上版本** — 未签名的 IPA **仅供测试**，可能不稳定。[使用 AltStore Classic 或 Sideloadly 安装和更新](https://termiport.com/zh/docs/install.html#ios)。
+
+[安装与首次连接](https://termiport.com/zh/docs/install.html) · [在线版本历史](https://termiport.com/zh/changelog/)
+
+## 功能
+
+- SSH 主机和分组管理、密钥、跳板机、已知主机和断线重连。
+- 支持文件密钥、使用 Touch ID 的安全隔区密钥和 FIDO2 安全密钥。
+- 通过内置 SSH 代理转发密钥。
+- 本地、远程和动态端口转发（SOCKS）。
+- SFTP 传输队列，以及通过 Android 系统选择器或 iOS“文件”应用选择的文件夹。
+- 本地终端和串口连接，包括 Android USB-OTG 串口。
+- 保存命令片段并在选定的 SSH 主机上运行。
+- 从 OpenSSH、PuTTY、KiTTY、SecureCRT、MobaXterm、Tabby 和 CSV 导入。macOS 还支持从 Termius 导入。
+- 端到端加密同步，可[自行部署服务器和门户](https://termiport.com/zh/docs/server.html)。
+
+## 安全与同步
+
+本地保险库使用密码或密钥解锁。也可以在 **Settings → Security** 中为当前设备开启自动解锁。
+
+开启同步后，记录会在离开设备前加密。密钥只保存在你的设备上，服务器无法查看主机名、用户名、密钥或设备名称。新设备通过账户密码登录后即可同步。若已开启双重认证，还需使用身份验证器或 FIDO2 安全密钥。创建账户时，恢复码只显示一次，请妥善保管。
+
+## 账户门户
+
+在已连接的设备上选择 **Settings → Sync → Account portal → Get sign-in code**，然后在[官方门户](https://portal.termiport.com/?lang=zh)或自托管服务器提供的 HTTPS 地址输入一次性验证码。你可以管理账户、设备、安全设置和浏览器会话。需要确认请求时，在生成验证码的设备上选择 **Refresh Access**，核对后再确认。
+
+服务器管理员可查看账户概况并结束浏览器会话。管理组织需要有效的签名团队版或企业版许可证。所有者在席位限额内管理成员，组织管理员管理工程师和操作员。成员可以查看所属组织和自己的角色。
+
+## 许可证
+
+- 每个账户可免费同步最多 3 台活跃设备。已撤销的设备不计入限额。
+- 个人许可证可提高设备上限。许可证绑定账户邮箱，可在任意 TermiPort 服务器上使用。
+- 在 **Settings → License → Install License…** 中安装许可证。
+- 许可证可以限时或永久有效。限时许可证到期后有 14 天宽限期，随后恢复免费额度。最早注册的设备保留完整同步功能，其余设备转为只读。已有数据不会被删除。
+
+## 更新
+
+macOS、Windows 和 Android 会在启动时检查签名更新。你也可以选择 **Check for Updates…** 手动检查。Linux 用户可通过软件源或官网下载页更新。
+
+## 反馈问题
+
+请在 [GitHub Issues](https://github.com/yukh975/termiport/issues) 中注明 TermiPort 版本、操作系统和复现步骤。
+
+---
+
+© 2026 Yuriy Khachaturian。保留所有权利。
