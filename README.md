@@ -6,6 +6,14 @@ device. End-to-end encrypted sync is optional.
 
 [Website](https://termiport.com/) · [Documentation](https://termiport.com/docs/) · [Версия на русском](README.ru.md)
 
+## Help test TermiPort
+
+**Testers get free, lifetime access to every TermiPort feature, with no restrictions.**
+
+We welcome testers on every platform, especially iPhone and iPad. Try connecting to a test server over SSH, transferring a file with SFTP, or running a snippet. Tell us what worked and where you got stuck.
+
+[Join the testing program](https://yukh.net/en/) by telling us which devices you use. Report bugs in [GitHub Issues](https://github.com/yukh975/termiport/issues). Keep passwords, private keys and server addresses out of public reports.
+
 ## Download
 
 Get the latest installer from [GitHub Releases](https://github.com/yukh975/termiport/releases/latest)
@@ -45,7 +53,7 @@ or the [download page](https://termiport.com/#download).
 
 ## Account portal
 
-If your sync server has enabled the built-in portal, open **Settings → Sync → Account portal → Get sign-in code** on a connected device. Enter the single-use code at the HTTPS address shown in the app (`/portal/`). The portal shows your account, devices, security and browser sessions. To confirm a request, select **Refresh Access** in the app on the device that issued the code, then review it.
+If your sync server has enabled the built-in portal, open **Settings → Sync → Account portal → Get sign-in code** on a connected device. Enter the single-use code at the [official portal](https://portal.termiport.com/) or the HTTPS address shown by your self-hosted server. The portal shows your account, devices, security and browser sessions. To confirm a request, select **Refresh Access** in the app on the device that issued the code, then review it.
 
 Server administrators can view account summaries and request an end to an account’s browser sessions. Organization management requires an active, signed Team or Enterprise license. Owners manage membership within the seat limit, organization administrators manage engineers and operators, and those members can view their organization and role.
 
