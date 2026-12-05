@@ -6,6 +6,19 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md)
 
+## 26.12.5.109
+
+### Added
+
+- The built-in TermiPort account portal shows devices, security settings, licenses and browser sessions. Sign in with a one-time code from the app. Review email and password changes, devices, authenticator settings and security keys on the originating device.
+- Server administrators can review accounts and end portal sessions. A signed Team or Enterprise license lets owners create organizations and assign paid seats and roles. Shared vaults and collaborative command execution are not available yet.
+- Snippets can remember selected SSH hosts. Saved hosts are listed first and
+  preselected for the next run. You can change the selection for a single run.
+
+### Fixed
+
+- The confirmation for deleting a snippet appears above its editor.
+
 ## 26.12.4.108
 
 ### Added
