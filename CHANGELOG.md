@@ -10,7 +10,7 @@ All notable changes to TermiPort, newest first. Format based on
 
 ### Added
 
-- TermiPort is available for iPhone and iPad running iOS or iPadOS 16 or later. Sign the IPA with AltStore Classic or Sideloadly. The terminal includes a row of extra keys, and SFTP can use a folder selected in Files.
+- The build for iPhone and iPad running iOS or iPadOS 16 or later is for testing and may be unstable. Sign the IPA with AltStore Classic or Sideloadly. The terminal includes a row of extra keys, and SFTP can use a folder selected in Files.
 - Save frequently used commands as snippets and run them on selected SSH hosts.
   Each host opens a separate tab with its output. Snippets sync with the vault and
   are included in encrypted backups.
