@@ -43,6 +43,12 @@ or the [download page](https://termiport.com/#download).
 - A recovery code is shown once when the account is created. Keep it for
   emergencies.
 
+## Account portal
+
+If your sync server has enabled the built-in portal, open **Settings → Sync → Account portal → Get sign-in code** on a connected device. Enter the single-use code at the HTTPS address shown in the app (`/portal/`). The portal shows your account, devices, security and browser sessions. To confirm a request, select **Refresh Access** in the app on the device that issued the code, then review it.
+
+Server administrators can view account summaries and request an end to an account’s browser sessions. Organization management requires an active, signed Team or Enterprise license. Owners manage membership within the seat limit, organization administrators manage engineers and operators, and those members can view their organization and role.
+
 ## Licenses
 
 - Sync is free for up to 3 active devices per account. Revoked devices do
