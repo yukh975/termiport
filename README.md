@@ -8,7 +8,9 @@ device. End-to-end encrypted sync is optional.
 
 ## Help test TermiPort
 
-**Testers get free, lifetime access to every TermiPort feature, with no restrictions.**
+**Active testers get free, lifetime access to every TermiPort feature, with no restrictions.**
+
+To qualify, regularly try new releases and share specific feedback on what you tested and how it went. Signing up alone does not qualify. Reports of successful tests are welcome, too.
 
 We welcome testers on every platform, especially iPhone and iPad. Try connecting to a test server over SSH, transferring a file with SFTP, or running a snippet. Tell us what worked and where you got stuck.
 
