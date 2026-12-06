@@ -6,6 +6,12 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.6.112
+
+### Fixed
+
+- Android and desktop now check for updates before vault unlock. You can install a fix even if the vault fails to open. On iPhone and iPad, the lock screen links to the latest IPA and installation instructions.
+
 ## 26.12.6.111
 
 ### Fixed
