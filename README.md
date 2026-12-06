@@ -4,6 +4,10 @@ TermiPort is a terminal and SSH client for **macOS, Windows, Linux, Android, iPh
 It stores hosts, keys, and connection settings in an encrypted vault on your
 device. End-to-end encrypted sync is optional.
 
+[![Get TermiPort via F-Droid](https://fdroid.gitlab.io/artwork/badge/get-it-on.png)](https://fdroid.termiport.com/en/)
+
+**Android** · [Add the TermiPort repository](https://fdroid.termiport.com/en/) using the button or QR code. Then search for TermiPort in F-Droid to install it and receive updates.
+
 [Website](https://termiport.com/) · [Documentation](https://termiport.com/docs/) · [Версия на русском](README.ru.md) · [简体中文](README.zh.md)
 
 ## Help test TermiPort
@@ -24,7 +28,7 @@ or the [download page](https://termiport.com/#download).
 - **macOS 13.3 or later** — DMG for Apple silicon or Intel.
 - **Windows** — 64-bit installer for Windows 10 (1709 or later) and Windows 11.
 - **Linux x86_64** — DEB for Debian and Ubuntu, RPM for ALT p11 and Sisyphus, or AppImage.
-- **Android 9 or later** — arm64 APK. Fingerprint unlock requires Android 12 or later. [F-Droid — developer repository and QR code](https://fdroid.termiport.com/en/)
+- **Android 9 or later** — arm64 APK. Fingerprint unlock requires Android 12 or later.
 - **iOS and iPadOS 16 or later** — unsigned IPA **for testing**. This build may be unstable. [Install and update using AltStore Classic or Sideloadly](https://termiport.com/docs/install.html#ios).
 
 [Installation and first connection](https://termiport.com/docs/install.html) · [Release notes](https://termiport.com/changelog/)
