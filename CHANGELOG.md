@@ -6,6 +6,12 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.6.111
+
+### Fixed
+
+- Fixed a vault opening error after syncing a deleted record that an older client did not recognize. The app now restores the local deletion flag from the verified encrypted record without resetting the vault.
+
 ## 26.12.5.110
 
 ### Added
