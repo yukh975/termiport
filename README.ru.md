@@ -4,6 +4,10 @@ TermiPort — терминал и SSH-клиент для **macOS, Windows, Linu
 Хосты, ключи и настройки подключений хранятся в зашифрованном хранилище на
 устройстве. Синхронизацию со сквозным шифрованием можно включить по желанию.
 
+[![Установить TermiPort через F-Droid](https://fdroid.gitlab.io/artwork/badge/get-it-on.png)](https://fdroid.termiport.com/ru/)
+
+**Android** · [Добавьте репозиторий TermiPort](https://fdroid.termiport.com/ru/) по кнопке или QR-коду. Затем найдите TermiPort в F-Droid, чтобы установить приложение и получать обновления.
+
 [Сайт](https://termiport.com/ru/) · [Документация](https://termiport.com/ru/docs/) · [English version](README.md) · [简体中文](README.zh.md)
 
 ## Приглашаем тестировщиков
@@ -24,7 +28,7 @@ TermiPort — терминал и SSH-клиент для **macOS, Windows, Linu
 - **macOS 13.3 и новее** — DMG для Apple silicon или Intel.
 - **Windows** — 64-разрядный установщик для Windows 10 (1709 и новее) и Windows 11.
 - **Linux x86_64** — DEB для Debian и Ubuntu, RPM для ALT p11 и Sisyphus или AppImage.
-- **Android 9 и новее** — APK для arm64. Для открытия хранилища по отпечатку нужен Android 12 или новее. [F-Droid — репозиторий разработчика и QR-код](https://fdroid.termiport.com/ru/)
+- **Android 9 и новее** — APK для arm64. Для открытия хранилища по отпечатку нужен Android 12 или новее.
 - **iOS и iPadOS 16 и новее** — неподписанный IPA **для тестирования**. Приложение может работать нестабильно. [Установка и обновление через AltStore Classic или Sideloadly](https://termiport.com/ru/docs/install.html#ios).
 
 [Установка и первое подключение](https://termiport.com/ru/docs/install.html) · [История версий](https://termiport.com/ru/changelog/)
