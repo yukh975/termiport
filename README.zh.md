@@ -21,7 +21,7 @@ TermiPort 是一款支持 **macOS、Windows、Linux、Android、iPhone 和 iPad*
 - **macOS 13.3 及以上版本** — 提供适用于 Apple 芯片和 Intel 处理器的 DMG。
 - **Windows** — 适用于 Windows 10 1709 及以上版本和 Windows 11 的 64 位安装程序。
 - **Linux x86_64** — Debian 和 Ubuntu 使用 DEB，ALT p11 和 Sisyphus 使用 RPM，其他发行版可使用 AppImage。
-- **Android 9 及以上版本** — arm64 APK。指纹解锁需要 Android 12 或更高版本。 [F-Droid 开发者软件源和二维码](https://fdroid.yukh.net/zh/)
+- **Android 9 及以上版本** — arm64 APK。指纹解锁需要 Android 12 或更高版本。 [F-Droid 开发者软件源和二维码](https://fdroid.termiport.com/zh/)
 - **iOS 和 iPadOS 16 及以上版本** — 未签名的 IPA **仅供测试**，可能不稳定。[使用 AltStore Classic 或 Sideloadly 安装和更新](https://termiport.com/zh/docs/install.html#ios)。
 
 [安装与首次连接](https://termiport.com/zh/docs/install.html) · [在线版本历史](https://termiport.com/zh/changelog/)
