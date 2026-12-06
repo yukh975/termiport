@@ -24,7 +24,7 @@ or the [download page](https://termiport.com/#download).
 - **macOS 13.3 or later** — DMG for Apple silicon or Intel.
 - **Windows** — 64-bit installer for Windows 10 (1709 or later) and Windows 11.
 - **Linux x86_64** — DEB for Debian and Ubuntu, RPM for ALT p11 and Sisyphus, or AppImage.
-- **Android 9 or later** — arm64 APK. Fingerprint unlock requires Android 12 or later.
+- **Android 9 or later** — arm64 APK. Fingerprint unlock requires Android 12 or later. [F-Droid — developer repository and QR code](https://fdroid.yukh.net/en/)
 - **iOS and iPadOS 16 or later** — unsigned IPA **for testing**. This build may be unstable. [Install and update using AltStore Classic or Sideloadly](https://termiport.com/docs/install.html#ios).
 
 [Installation and first connection](https://termiport.com/docs/install.html) · [Release notes](https://termiport.com/changelog/)
