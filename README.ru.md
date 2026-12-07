@@ -90,3 +90,8 @@ TermiPort — терминал и SSH-клиент для **macOS, Windows, Linu
 ---
 
 © 2026 Yuriy Khachaturian. Все права защищены.
+
+## Другие проекты
+
+- [Конвертер валют](https://f-droid.org/packages/net.yukh.currency/)
+- [Twinbox](https://twinbox.yukh.net/ru/)
