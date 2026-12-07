@@ -6,6 +6,13 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.7.113
+
+- The “Our projects” section in About TermiPort links to Twinbox, 3X-UI Manager, the 3X-UI manual and netadm.pro.
+- Teams owners and administrators can share a password or SSH private key with the people who have access to a host. After revoking access, replace the credential on the SSH server too.
+- Open Session Information to check the negotiated key exchange for each SSH hop. Sync now prefers hybrid TLS when the server supports it.
+- Shared Teams credentials now use X-Wing. Existing credentials migrate after their recipients open the updated client and an administrator refreshes the workspace.
+
 ## 26.12.6.112
 
 ### Fixed
