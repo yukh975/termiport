@@ -73,3 +73,8 @@ macOS、Windows 和 Android 会在启动时检查签名更新。你也可以选�
 ---
 
 © 2026 Yuriy Khachaturian。保留所有权利。
+
+## 其他项目
+
+- [汇率换算器](https://f-droid.org/packages/net.yukh.currency/)
+- [Twinbox](https://twinbox.yukh.net/zh/)
