@@ -90,3 +90,8 @@ TermiPort version, operating system, and steps to reproduce the problem.
 ---
 
 © 2026 Yuriy Khachaturian. All rights reserved.
+
+## Other projects
+
+- [Currency Converter](https://f-droid.org/packages/net.yukh.currency/)
+- [Twinbox](https://twinbox.yukh.net/)
