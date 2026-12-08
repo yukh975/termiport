@@ -6,6 +6,11 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.8.114
+
+- New software SSH keys default to ML-DSA-44 + Ed25519. Ed25519, ECDSA P-256 and RSA 4096 remain available. Search keys by label, fingerprint, algorithm or device and press Esc to clear the filter.
+- Added a link to Currency Converter on F-Droid under About TermiPort → Our projects.
+
 ## 26.12.7.113
 
 - The “Our projects” section in About TermiPort links to Twinbox, 3X-UI Manager, the 3X-UI manual and netadm.pro.
