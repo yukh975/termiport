@@ -6,6 +6,10 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.8.115
+
+- Organization owners can require two-factor authentication. Owners and administrators can set member access deadlines and review recent changes without seeing vault contents.
+
 ## 26.12.8.114
 
 - New software SSH keys default to ML-DSA-44 + Ed25519. Ed25519, ECDSA P-256 and RSA 4096 remain available. Search keys by label, fingerprint, algorithm or device and press Esc to clear the filter.
