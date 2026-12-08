@@ -6,6 +6,11 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.8.116
+
+- Enterprise owners can grant SSH access to a specific host and login. The app requests a certificate valid for up to five minutes. The portal records issuance and revocation.
+- Managed Linux hosts can now fetch signed revocation lists automatically. After an update, OpenSSH rejects revoked certificates on new connections. Existing sessions stay open.
+
 ## 26.12.8.115
 
 - Organization owners can require two-factor authentication. Owners and administrators can set member access deadlines and review recent changes without seeing vault contents.
