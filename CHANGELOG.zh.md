@@ -2,6 +2,11 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md) · [简体中文说明](README.zh.md)
 
+## 26.12.8.114
+
+- 新建 SSH 软件密钥默认使用 ML-DSA-44 + Ed25519，也可选择 Ed25519、ECDSA P-256 或 RSA 4096。支持按名称、指纹、算法或设备搜索密钥，按 Esc 清除筛选。
+- 在“关于 TermiPort” → “我们的项目”中添加了指向 F-Droid 上“汇率换算器”的链接。
+
 ## 26.12.7.113
 
 - “关于 TermiPort”中的“我们的项目”提供了 Twinbox、3X-UI Manager、3X-UI 使用指南和 netadm.pro 的链接。
