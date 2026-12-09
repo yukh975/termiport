@@ -38,7 +38,7 @@ TermiPort 是一款支持 **macOS、Windows、Linux、Android、iPhone 和 iPad*
 - 本地、远程和动态端口转发（SOCKS）。
 - SFTP 传输队列，以及通过 Android 系统选择器或 iOS“文件”应用选择的文件夹。
 - 本地终端和串口连接，包括 Android USB-OTG 串口。
-- [Teams](https://termiport.com/zh/docs/portal.html#teams) — 拥有 Team 或 Enterprise 许可证的组织成员可以共享 SSH 主机和命令片段。每个人使用自己的密钥或密码连接。
+- [Teams](https://termiport.com/zh/docs/portal.html#teams) — 拥有 Team 或 Enterprise 许可证的组织成员可以共享 SSH 主机和命令片段。成员可以使用自己的凭据或组织共享的授权连接。
 - 保存命令片段并在选定的 SSH 主机上运行。
 - 从 OpenSSH、PuTTY、KiTTY、SecureCRT、MobaXterm、Tabby 和 CSV 导入。macOS 还支持从 Termius 导入。
 - 端到端加密同步，可[自行部署服务器和门户](https://termiport.com/zh/docs/server.html)。
@@ -47,13 +47,15 @@ TermiPort 是一款支持 **macOS、Windows、Linux、Android、iPhone 和 iPad*
 
 本地保险库使用密码或密钥解锁。也可以在 **Settings → Security** 中为当前设备开启自动解锁。
 
-开启同步后，记录会在离开设备前加密。密钥只保存在你的设备上，服务器无法查看主机名、用户名、密钥或设备名称。新设备通过账户密码登录后即可同步。若已开启双重认证，还需使用身份验证器或 FIDO2 安全密钥。创建账户时，恢复码只显示一次，请妥善保管。
+开启同步后，记录会在离开设备前加密。加密密钥只保存在你的设备上，保护保险库中已保存的主机名、登录名、私钥与设备名称。新设备通过账户密码登录后即可同步。若已开启双重认证，还需使用身份验证器或 FIDO2 安全密钥。创建账户时，恢复码只显示一次，请妥善保管。
 
 ## 账户门户
 
 在已连接的设备上选择 **Settings → Sync → Account portal → Get sign-in code**，然后在[官方门户](https://portal.termiport.com/?lang=zh)或自托管服务器提供的 HTTPS 地址输入一次性验证码。你可以管理账户、设备、安全设置和浏览器会话。需要确认请求时，在生成验证码的设备上选择 **Refresh Access**，核对后再确认。
 
 服务器管理员可查看账户概况并结束浏览器会话。管理组织需要有效的签名团队版或企业版许可证。所有者在席位限额内管理成员，组织管理员管理工程师和操作员。成员可以查看所属组织和自己的角色。
+
+使用 Enterprise 时，组织所有者可逐次审批 SSH 证书签发，并通过已登记的 Linux 网关管理交互式会话。自托管部署可使用 LDAP、Active Directory 或 OpenID Connect 验证组织访问权限。[Enterprise 访问与录制](https://termiport.com/zh/docs/enterprise.html) · [常见问题](https://termiport.com/zh/docs/faq.html)
 
 ## 许可证
 
