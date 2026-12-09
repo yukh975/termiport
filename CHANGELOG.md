@@ -6,6 +6,13 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.9.117
+
+- Enterprise owners can require approval for each SSH certificate on a specific host. An approval is valid for one issuance on the requesting device.
+- Enterprise owners can see active SSH gateway sessions and disconnect them. When recording is enabled, members see the retention period before connecting. Owners can review or delete recorded terminal output.
+- Self-hosted Enterprise deployments can check membership against LDAP or Active Directory and use OpenID Connect for portal sign-in.
+- The documentation now includes a FAQ and practical examples for setup, troubleshooting and team access.
+
 ## 26.12.8.116
 
 - Enterprise owners can grant SSH access to a specific host and login. The app requests a certificate valid for up to five minutes. The portal records issuance and revocation.
