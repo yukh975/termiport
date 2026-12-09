@@ -6,6 +6,14 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.9.118
+
+- The gateway recording viewer now closes when the app goes into the background or the retention period ends. A delayed response cannot reopen the recording.
+- Android handles closing the app without a crash when the USB receiver is already unregistered.
+- Locking the vault invalidates a pending team key selection, even if you unlock it before returning from the file picker.
+- Self-hosted SQLite restore checks archive integrity, database schema and key compatibility with existing SSH gateway data before stopping the server.
+- Enterprise checks the validity window reported by the OIDC provider before and after fetching group membership.
+
 ## 26.12.9.117
 
 - Enterprise owners can require approval for each SSH certificate on a specific host. An approval is valid for one issuance on the requesting device.
