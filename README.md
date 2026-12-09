@@ -41,7 +41,7 @@ or the [download page](https://termiport.com/#download).
 - Port forwarding: local, remote, dynamic (SOCKS)
 - SFTP with a transfer queue and support for folders selected through Android’s system picker or Files on iOS
 - Local terminal and serial connections, including USB-OTG serial on Android
-- [Teams](https://termiport.com/docs/portal.html#teams) — Share SSH hosts and snippets with members of a licensed Team or Enterprise organization. Each member connects with their own key or password.
+- [Teams](https://termiport.com/docs/portal.html#teams) — Share SSH hosts and snippets with members of a licensed Team or Enterprise organization. Members can connect using personal credentials or with access shared by the organization.
 - Snippets for saving commands and running them on selected SSH hosts
 - Import from OpenSSH, PuTTY, KiTTY, SecureCRT, MobaXterm, Tabby, CSV, and Termius on macOS
 - End-to-end encrypted sync, with an option to host your own sync server
@@ -51,8 +51,8 @@ or the [download page](https://termiport.com/#download).
 - The local vault is encrypted. Unlock it with your configured password or key.
   You can enable automatic unlock on a device under **Settings → Security**.
 - Sync is optional. Records leave the computer encrypted with a key that only
-  your devices hold; the server never sees hostnames, usernames, keys or
-  device names.
+  your devices hold. This protects the saved hostnames, logins, private
+  keys and device names in the vault.
 - A new device needs only the account password and the second factor, if
   it is on (an authenticator app or a FIDO2 key), and syncs at once.
 - A recovery code is shown once when the account is created. Keep it for
@@ -63,6 +63,8 @@ or the [download page](https://termiport.com/#download).
 If your sync server has enabled the built-in portal, open **Settings → Sync → Account portal → Get sign-in code** on a connected device. Enter the single-use code at the [official portal](https://portal.termiport.com/) or the HTTPS address shown by your self-hosted server. The portal shows your account, devices, security and browser sessions. To confirm a request, select **Refresh Access** in the app on the device that issued the code, then review it.
 
 Server administrators can view account summaries and request an end to an account’s browser sessions. Organization management requires an active, signed Team or Enterprise license. Owners manage membership within the seat limit, organization administrators manage engineers and operators, and those members can view their organization and role.
+
+With Enterprise, owners can approve one SSH certificate at a time and manage interactive sessions through an enrolled Linux gateway. Self-hosted deployments can authorize organization access through LDAP, Active Directory or OpenID Connect. [Enterprise access and recording](https://termiport.com/docs/enterprise.html) · [FAQ](https://termiport.com/docs/faq.html)
 
 ## Licenses
 
