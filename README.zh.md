@@ -33,6 +33,7 @@ TermiPort 是一款支持 **macOS、Windows、Linux、Android、iPhone 和 iPad*
 ## 功能
 
 - SSH 主机和分组管理、密钥、跳板机、已知主机和断线重连。
+- [远程桌面](https://termiport.com/zh/docs/hosts.html#remote-desktop)：通过个人配置在标签页中使用 RDP 和 VNC，支持触控与键盘输入。
 - 支持文件密钥、使用 Touch ID 的安全隔区密钥和 FIDO2 安全密钥。
 - 通过内置 SSH 代理转发密钥。
 - 本地、远程和动态端口转发（SOCKS）。
@@ -66,7 +67,7 @@ TermiPort 是一款支持 **macOS、Windows、Linux、Android、iPhone 和 iPad*
 
 ## 更新
 
-macOS、Windows 和 Android 会在启动时检查签名更新。你也可以选择 **Check for Updates…** 手动检查。Linux 用户可通过软件源或官网下载页更新。
+macOS、Windows 和直接下载的 Android 构建会在启动时检查已签名的更新，也可以选择 **Check for Updates…** 手动检查。通过 F-Droid 安装的版本请在 F-Droid 中更新。ALT Linux 用户应使用对应分支的软件源或 RPM。其他 Linux 发行版可通过包管理器更新，或下载新版 DEB 或 AppImage。iPhone 和 iPad 用户请使用新版 IPA 和原来的签名方式。
 
 ## 反馈问题
 
