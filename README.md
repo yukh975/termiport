@@ -36,6 +36,7 @@ or the [download page](https://termiport.com/#download).
 ## Features
 
 - SSH: hosts, groups, keys, jump hosts, known hosts, automatic reconnect
+- [Remote desktops](https://termiport.com/docs/hosts.html#remote-desktop) — personal profiles for RDP and VNC sessions in tabs, with touch and keyboard input.
 - Keys: file keys, Secure Enclave keys with Touch ID, FIDO2 security keys
 - Agent forwarding through a built-in agent
 - Port forwarding: local, remote, dynamic (SOCKS)
@@ -80,9 +81,7 @@ With Enterprise, owners can approve one SSH certificate at a time and manage int
 
 ## Updates
 
-On macOS, Windows, and Android, TermiPort checks for signed updates at launch
-and through **Check for Updates…**. For Linux, use your package repository or
-the download page.
+On macOS, Windows, and direct-download Android builds, TermiPort checks for signed updates at launch and through **Check for Updates…**. Use F-Droid to update an F-Droid installation. On ALT Linux, use the package repository or RPM for your branch. On other Linux distributions, use your package manager or download the new DEB or AppImage. On iPhone and iPad, use the latest IPA and your existing signing method.
 
 ## Report a bug
 
