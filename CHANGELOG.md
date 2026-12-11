@@ -6,6 +6,12 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.11.119
+
+- Save personal RDP and VNC profiles in Remote Desktops. Profiles sync between devices and are included in encrypted backups. Open a profile in a tab to view and control the remote desktop. Switch between fit and actual size, and use the Keyboard button on mobile.
+
+- On Linux, update TermiPort through your package manager or replace the AppImage with the latest download. The app now shows “Check for Updates” only in builds that receive in-app updates.
+
 ## 26.12.9.118
 
 - The gateway recording viewer now closes when the app goes into the background or the retention period ends. A delayed response cannot reopen the recording.
