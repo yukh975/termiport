@@ -6,6 +6,17 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.11.120
+
+- RDP uses the Windows keyboard layout when you type on a physical keyboard. Switch layouts using the shortcut configured in Windows or the language indicator on the remote taskbar.
+- Copy and paste text between your device and Windows when the server allows clipboard sharing. On a Mac, use ⌘C and ⌘V.
+- The RDP pointer follows your mouse during screen updates. The remote desktop no longer draws a second pointer.
+- With **Auto resolution** enabled, RDP requests the window size at sign-in and when the window changes on compatible servers. **Fit to window** scales an RDP or VNC desktop to fill the tab.
+- In RDP and VNC, **Disconnect** closes the tab. If the connection drops, the tab offers **Reconnect**. In 1:1 view, drag with the mouse or swipe with **Pan** enabled.
+- RDP and VNC profiles can save a password in the encrypted vault. Opening the profile or selecting **Reconnect** signs in with the saved password. Use **Password options** to replace or forget it.
+- For an RDP server with an untrusted certificate, compare its SHA-256 fingerprint and choose whether to trust it once or remember it for that address and port. If a remembered certificate changes, the connection pauses for confirmation.
+- In RDP and VNC tabs on Android, each tap on Backspace in Gboard now sends one deletion, including when you alternate Enter and Backspace or tap several times in quick succession.
+
 ## 26.12.11.119
 
 - Save personal RDP and VNC profiles in Remote Desktops. Profiles sync between devices and are included in encrypted backups. Open a profile in a tab to view and control the remote desktop. Switch between fit and actual size, and use the Keyboard button on mobile.
