@@ -42,7 +42,10 @@ or the [download page](https://termiport.com/#download).
 - Port forwarding: local, remote, dynamic (SOCKS)
 - SFTP with a transfer queue and support for folders selected through Android’s system picker or Files on iOS
 - Local terminal and serial connections, including USB-OTG serial on Android
-- [Teams](https://termiport.com/docs/portal.html#teams) — Share SSH hosts and snippets with members of a licensed Team or Enterprise organization. Members can connect using personal credentials or with access shared by the organization.
+- [Teams](https://termiport.com/docs/portal.html#teams) — Share SSH hosts and snippets with members of your organization. Members can connect using personal credentials or with access shared by the organization.
+- Automation — Schedule SSH snippets locally and review run history.
+- Infrastructure monitoring — Check TCP availability for direct SSH hosts and view status history and change notifications.
+- Teams workspace search — Find shared folders, hosts, snippets and user groups.
 - Snippets for saving commands and running them on selected SSH hosts
 - Import from OpenSSH, PuTTY, KiTTY, SecureCRT, MobaXterm, Tabby, CSV, and Termius on macOS
 - End-to-end encrypted sync, with an option to host your own sync server
@@ -63,11 +66,17 @@ or the [download page](https://termiport.com/#download).
 
 If your sync server has enabled the built-in portal, open **Settings → Sync → Account portal → Get sign-in code** on a connected device. Enter the single-use code at the [official portal](https://portal.termiport.com/) or the HTTPS address shown by your self-hosted server. The portal shows your account, devices, security and browser sessions. To confirm a request, select **Refresh Access** in the app on the device that issued the code, then review it.
 
-Server administrators can view account summaries and request an end to an account’s browser sessions. Organization management requires an active, signed Team or Enterprise license. Owners manage membership within the seat limit, organization administrators manage engineers and operators, and those members can view their organization and role.
+Server administrators can view account summaries and request an end to an account’s browser sessions. Owners manage membership, organization administrators manage engineers and operators, and those members can view their organization and role. In the portal you can filter organization members and audit events and export audit results as JSON Lines, according to your role.
 
 With Enterprise, owners can approve one SSH certificate at a time and manage interactive sessions through an enrolled Linux gateway. Self-hosted deployments can authorize organization access through LDAP, Active Directory or OpenID Connect. [Enterprise access and recording](https://termiport.com/docs/enterprise.html) · [FAQ](https://termiport.com/docs/faq.html)
 
+## Temporary free access
+
+The official sync server has temporary free access enabled. Accounts can sync unlimited devices, use Teams and Enterprise, and create organizations in the portal without a license. Device and access revocations, organization roles and resource permissions still apply. Administrators of self-hosted servers can enable free access and manually restore standard license limits in the portal. Restoring limits suspends organizations that lack a valid license.
+
 ## Licenses
+
+With standard limits enabled, managing an organization requires an active signed Team or Enterprise license, and the following limits apply to sync.
 
 - Sync is free for up to 3 active devices per account. Revoked devices do
   not count.
