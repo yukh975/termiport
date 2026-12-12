@@ -39,7 +39,10 @@ TermiPort 是一款支持 **macOS、Windows、Linux、Android、iPhone 和 iPad*
 - 本地、远程和动态端口转发（SOCKS）。
 - SFTP 传输队列，以及通过 Android 系统选择器或 iOS“文件”应用选择的文件夹。
 - 本地终端和串口连接，包括 Android USB-OTG 串口。
-- [Teams](https://termiport.com/zh/docs/portal.html#teams) — 拥有 Team 或 Enterprise 许可证的组织成员可以共享 SSH 主机和命令片段。成员可以使用自己的凭据或组织共享的授权连接。
+- [Teams](https://termiport.com/zh/docs/portal.html#teams) — 组织成员可以共享 SSH 主机和命令片段。成员可以使用自己的凭据或组织共享的授权连接。
+- 自动化：在本地为 SSH 命令片段设置定时任务并查看运行记录。
+- 基础设施监控：通过 TCP 检查直连 SSH 主机的可用性，查看状态历史和变更通知。
+- Teams 工作区搜索：查找共享文件夹、主机、命令片段和用户组。
 - 保存命令片段并在选定的 SSH 主机上运行。
 - 从 OpenSSH、PuTTY、KiTTY、SecureCRT、MobaXterm、Tabby 和 CSV 导入。macOS 还支持从 Termius 导入。
 - 端到端加密同步，可[自行部署服务器和门户](https://termiport.com/zh/docs/server.html)。
@@ -54,11 +57,17 @@ TermiPort 是一款支持 **macOS、Windows、Linux、Android、iPhone 和 iPad*
 
 在已连接的设备上选择 **Settings → Sync → Account portal → Get sign-in code**，然后在[官方门户](https://portal.termiport.com/?lang=zh)或自托管服务器提供的 HTTPS 地址输入一次性验证码。你可以管理账户、设备、安全设置和浏览器会话。需要确认请求时，在生成验证码的设备上选择 **Refresh Access**，核对后再确认。
 
-服务器管理员可查看账户概况并结束浏览器会话。管理组织需要有效的签名团队版或企业版许可证。所有者在席位限额内管理成员，组织管理员管理工程师和操作员。成员可以查看所属组织和自己的角色。
+服务器管理员可查看账户概况并结束浏览器会话。所有者管理成员，组织管理员管理工程师和操作员。成员可以查看所属组织和自己的角色。在权限范围内，可在门户中筛选组织成员和审计事件，并将筛选后的事件导出为 JSON Lines。
 
 使用 Enterprise 时，组织所有者可逐次审批 SSH 证书签发，并通过已登记的 Linux 网关管理交互式会话。自托管部署可使用 LDAP、Active Directory 或 OpenID Connect 验证组织访问权限。[Enterprise 访问与录制](https://termiport.com/zh/docs/enterprise.html) · [常见问题](https://termiport.com/zh/docs/faq.html)
 
+## 临时免费访问
+
+官方同步服务器已启用临时免费模式。账户可以同步任意数量的设备，使用 Teams 和 Enterprise，并在门户中创建组织，无需许可证。设备和访问权限的撤销、组织角色以及资源权限仍然有效。自托管服务器的管理员可以在门户中启用免费模式，也可以手动恢复标准许可证限制。恢复限制后，没有有效许可证的组织会暂停使用。
+
 ## 许可证
+
+采用标准限制时，管理组织需要有效的签名 Team 或 Enterprise 许可证，同步则遵循以下规则。
 
 - 每个账户可免费同步最多 3 台活跃设备。已撤销的设备不计入限额。
 - 个人许可证可提高设备上限。许可证绑定账户邮箱，可在任意 TermiPort 服务器上使用。
