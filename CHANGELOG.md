@@ -6,6 +6,17 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.12.121
+
+- The official server now offers temporary free access to unlimited synced devices, organization creation, Teams and Enterprise. Server administrators can restore license limits manually.
+
+- Teams can search across folders. Organization owners and admins can filter members and download matching activity as JSONL.
+- Hosts → Monitoring checks selected SSH ports, keeps a local history and alerts you when a port becomes unavailable or recovers.
+- Schedule saved SSH snippets on this device, approve the command and hosts, and review exit codes in Schedules.
+- RDP connects faster to Windows with a local account.
+- After an RDP or VNC session ends, choose Reconnect or Close. Manage saved passwords from the profile.
+- On Linux, the application menu now lists TermiPort under Internet.
+
 ## 26.12.11.120
 
 - RDP uses the Windows keyboard layout when you type on a physical keyboard. Switch layouts using the shortcut configured in Windows or the language indicator on the remote taskbar.
