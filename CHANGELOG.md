@@ -6,6 +6,11 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.14.122
+
+- The connection lists are now called **SSH/SFTP** and **RDP/VNC**. RDP and VNC profiles share their own nested folders. Search by name, connect with Enter or a double-click, and use the context menu to edit or duplicate a profile. Disconnect closes the tab.
+- Open **Monitoring** from the sidebar to see all monitored hosts, ports and check results. Use the SSH folder tree or search to add or remove a check without changing the saved host.
+
 ## 26.12.12.121
 
 - The official server now offers temporary free access to unlimited synced devices, organization creation, Teams and Enterprise. Server administrators can restore license limits manually.
