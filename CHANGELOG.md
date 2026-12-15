@@ -6,6 +6,10 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.15.127
+
+- SSH, SFTP and RDP/VNC lists no longer select the first row when you open a folder or return from a session. Click empty space to clear the selection. A single search result is still selected automatically.
+
 ## 26.12.15.126
 
 - RDP now negotiates NLA or TLS automatically. Fixed disconnects on xrdp cursor updates. Closing the last SSH, RDP or VNC tab or a failed connection restores the original folder and search.
