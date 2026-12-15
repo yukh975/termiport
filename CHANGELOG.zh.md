@@ -2,6 +2,11 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md) · [简体中文说明](README.zh.md)
 
+## 26.12.15.125
+
+- RDP 配置新增适用于 xrdp 服务器的 TLS 模式，可在不使用 NLA 的情况下连接。默认仍启用 NLA。
+- 修复了连接 ALT Linux 等系统上的 xrdp 服务器时画面扭曲或无法显示的问题。
+
 ## 26.12.15.124
 
 - 关闭最后一个会话标签页后，现在会返回 **Home** 起始页，不再显示 **SSH Hosts** 列表。
