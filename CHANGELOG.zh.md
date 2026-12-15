@@ -2,6 +2,10 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md) · [简体中文说明](README.zh.md)
 
+## 26.12.15.126
+
+- RDP 可自动协商 NLA 或 TLS。修复了 xrdp 更新鼠标指针时连接中断的问题。关闭最后一个 SSH、RDP 或 VNC 标签页或连接失败的标签页后，将恢复原来的列表、文件夹和搜索条件。
+
 ## 26.12.15.125
 
 - RDP 配置新增适用于 xrdp 服务器的 TLS 模式，可在不使用 NLA 的情况下连接。默认仍启用 NLA。
