@@ -6,6 +6,12 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.14.123
+
+- The new **Home** page explains each menu section before you choose one.
+- The sidebar now groups Hosts, SFTP, Keys, Known Hosts and Teams under **SSH**. **Terminal** is now **Local Terminal**.
+- **Monitoring** can check the TCP port of a saved RDP or VNC profile without signing in.
+
 ## 26.12.14.122
 
 - The connection lists are now called **SSH/SFTP** and **RDP/VNC**. RDP and VNC profiles share their own nested folders. Search by name, connect with Enter or a double-click, and use the context menu to edit or duplicate a profile. Disconnect closes the tab.
