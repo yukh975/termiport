@@ -2,6 +2,12 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md) · [简体中文说明](README.zh.md)
 
+## 26.12.14.123
+
+- 新增 **Home** 起始页，提供各菜单分区的英文简介。选择分区后才会显示其内容。
+- 侧边栏将 Hosts、SFTP、Keys、Known Hosts 和 Teams 归入 **SSH** 分组。本地终端现称为 **Local Terminal**。
+- **Monitoring** 现可检查已保存的 RDP 或 VNC 配置中的 TCP 端口，无需登录服务器。
+
 ## 26.12.14.122
 
 - 连接列表现已更名为 **SSH/SFTP** 和 **RDP/VNC**。RDP 和 VNC 配置共用独立的多级文件夹，支持按名称搜索、按回车键或双击连接，以及通过右键菜单复制配置。主动断开连接时会直接关闭标签页。
