@@ -6,6 +6,11 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.15.125
+
+- RDP profiles can use TLS without NLA for xrdp servers. NLA remains the default.
+- Fixed distorted or missing graphics on xrdp servers, including ALT Linux.
+
 ## 26.12.15.124
 
 - Closing the last session tab now returns you to **Home** instead of **SSH Hosts**.
