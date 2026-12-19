@@ -6,6 +6,13 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.19.128
+
+- Organize SSH, RDP and VNC profiles with tags, colors, notes and favorites. Select multiple tags to find profiles that share all of them.
+- Home now shows favorites and recent connections. Quick search finds hosts, keys and snippets. Selecting a snippet opens it for review.
+- Teams now explains when access has been revoked. Schedule history shows connection errors. On mobile, Import is under SSH.
+- Fixed an Android shutdown issue and improved how search handles the keyboard, screen rotation and notification permissions on mobile.
+
 ## 26.12.15.127
 
 - SSH, SFTP and RDP/VNC lists no longer select the first row when you open a folder or return from a session. Click empty space to clear the selection. A single search result is still selected automatically.
