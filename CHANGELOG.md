@@ -6,6 +6,12 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.21.130
+
+- The entire menu now scrolls together on Android, iPhone and iPad. Menu items stay clear of the system bars, and Android icons follow the app’s light or dark theme.
+- Open Sync directly from the mobile menu. Back returns to the previous screen without the initial green outline. Removed the duplicate entry from Settings and fixed the clipped Done button in landscape.
+- Mobile keyboards no longer automatically capitalize or correct usernames, hostnames or connection labels. You can still enter uppercase letters manually.
+
 ## 26.12.21.129
 
 - The General menu groups Home and Favourites on desktop and mobile. Open Favourites to see saved connections or learn how to add the first one. Removed the duplicate New Host action from the mobile menu.
