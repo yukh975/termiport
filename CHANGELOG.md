@@ -6,6 +6,13 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.21.131
+
+- Added space between the star and Favourites on the Home screen, in the Favourites heading and in profile forms.
+- Password options now opens the selected RDP or VNC profile from Favourites without connecting. Opening a mobile menu by touch no longer highlights Connect or the first item. Keyboard focus stays visible.
+- On Android, the Back button or gesture closes the top menu first. If Back would minimize TermiPort, the app asks for confirmation. Cancel or press Back again to stay in the app.
+- On Android, iPhone and iPad, tap once to open folders in SSH Hosts, RDP/VNC and both SFTP panes. Tapping the three dots opens only the menu.
+
 ## 26.12.21.130
 
 - The entire menu now scrolls together on Android, iPhone and iPad. Menu items stay clear of the system bars, and Android icons follow the app’s light or dark theme.
