@@ -6,6 +6,13 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.21.129
+
+- The General menu groups Home and Favourites on desktop and mobile. Open Favourites to see saved connections or learn how to add the first one. Removed the duplicate New Host action from the mobile menu.
+- Right-click a saved SSH, RDP or VNC profile or tap ⋯ on mobile to add it to Favourites or remove it without editing the profile.
+- Favourites now offers the same profile actions as Hosts and RDP/VNC. Right-click a profile or tap ⋯ to edit, duplicate or delete it. Remove from Favourites keeps the saved profile.
+- In RDP and VNC, use Ctrl+C, Ctrl+X and Ctrl+V to copy, cut and paste text. Command shortcuts work on Mac and iPad. On a touchscreen, hold Keyboard for these actions.
+
 ## 26.12.19.128
 
 - Organize SSH, RDP and VNC profiles with tags, colors, notes and favorites. Select multiple tags to find profiles that share all of them.
