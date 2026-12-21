@@ -64,7 +64,7 @@ or the [download page](https://termiport.com/#download).
 
 ## Account portal
 
-If your sync server has enabled the built-in portal, open **Settings → Sync → Account portal → Get sign-in code** on a connected device. Enter the single-use code at the [official portal](https://portal.termiport.com/) or the HTTPS address shown by your self-hosted server. The portal shows your account, devices, security and browser sessions. To confirm a request, select **Refresh Access** in the app on the device that issued the code, then review it.
+On phones and tablets, open **Sync** from the main menu. On a computer, open **Settings → Sync**. If your sync server has enabled the built-in portal, open **Account portal → Get sign-in code** on a connected device. Enter the single-use code at the [official portal](https://portal.termiport.com/) or the HTTPS address shown by your self-hosted server. The portal shows your account, devices, security and browser sessions. To confirm a request, select **Refresh Access** in the app on the device that issued the code, then review it.
 
 Server administrators can view account summaries and request an end to an account’s browser sessions. Owners manage membership, organization administrators manage engineers and operators, and those members can view their organization and role. In the portal you can filter organization members and audit events and export audit results as JSON Lines, according to your role.
 
