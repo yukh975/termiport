@@ -2,6 +2,13 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md) · [简体中文说明](README.zh.md)
 
+## 26.12.21.131
+
+- 在首页、收藏页及配置表单中，星标与文字之间留出了适当的间距。
+- 在 Favourites 中点按 Password options，可直接打开所选 RDP 或 VNC 配置的密码选项，无需连接。触摸打开菜单时，Connect 等首个菜单项不再自动显示绿色边框。使用键盘导航时仍会显示焦点。
+- 在 Android 上，返回键或返回手势会先关闭当前菜单。将 TermiPort 切换到后台前，应用会请求确认。点按 Cancel 或再次返回即可留在应用中。
+- 在 Android、iPhone 和 iPad 上，轻点一次即可打开 SSH、RDP/VNC 以及 SFTP 本地和远程面板中的文件夹。点按省略号只会打开菜单。
+
 ## 26.12.21.130
 
 - 在 Android、iPhone 和 iPad 上，整个菜单可以一起滚动，菜单项不再被系统栏遮挡。Android 系统图标的颜色会随应用的浅色或深色主题切换。
