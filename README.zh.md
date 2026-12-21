@@ -55,7 +55,7 @@ TermiPort 是一款支持 **macOS、Windows、Linux、Android、iPhone 和 iPad*
 
 ## 账户门户
 
-在已连接的设备上选择 **Settings → Sync → Account portal → Get sign-in code**，然后在[官方门户](https://portal.termiport.com/?lang=zh)或自托管服务器提供的 HTTPS 地址输入一次性验证码。你可以管理账户、设备、安全设置和浏览器会话。需要确认请求时，在生成验证码的设备上选择 **Refresh Access**，核对后再确认。
+在手机和平板电脑上，从主菜单打开 **Sync**。在电脑上，选择 **Settings → Sync**。在已连接的设备上选择 **Account portal → Get sign-in code**，然后在[官方门户](https://portal.termiport.com/?lang=zh)或自托管服务器提供的 HTTPS 地址输入一次性验证码。你可以管理账户、设备、安全设置和浏览器会话。需要确认请求时，在生成验证码的设备上选择 **Refresh Access**，核对后再确认。
 
 服务器管理员可查看账户概况并结束浏览器会话。所有者管理成员，组织管理员管理工程师和操作员。成员可以查看所属组织和自己的角色。在权限范围内，可在门户中筛选组织成员和审计事件，并将筛选后的事件导出为 JSON Lines。
 
