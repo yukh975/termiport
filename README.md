@@ -47,7 +47,7 @@ or the [download page](https://termiport.com/#download).
 - Infrastructure monitoring — Check TCP availability for direct SSH hosts and view status history and change notifications.
 - Teams workspace search — Find shared folders, hosts, snippets and user groups.
 - Snippets for saving commands and running them on selected SSH hosts
-- Import from OpenSSH, PuTTY, KiTTY, SecureCRT, MobaXterm, Tabby, CSV, and Termius on macOS
+- Import from OpenSSH, PuTTY, KiTTY, SecureCRT, MobaXterm, mRemoteNG, WinSCP, Tabby, CSV, and Termius on macOS
 - End-to-end encrypted sync, with an option to host your own sync server
 
 ## Security and sync
