@@ -44,7 +44,7 @@ TermiPort 是一款支持 **macOS、Windows、Linux、Android、iPhone 和 iPad*
 - 基础设施监控：通过 TCP 检查直连 SSH 主机的可用性，查看状态历史和变更通知。
 - Teams 工作区搜索：查找共享文件夹、主机、命令片段和用户组。
 - 保存命令片段并在选定的 SSH 主机上运行。
-- 从 OpenSSH、PuTTY、KiTTY、SecureCRT、MobaXterm、Tabby 和 CSV 导入。macOS 还支持从 Termius 导入。
+- 从 OpenSSH、PuTTY、KiTTY、SecureCRT、MobaXterm、mRemoteNG、WinSCP、Tabby 和 CSV 导入。macOS 还支持从 Termius 导入。
 - 端到端加密同步，可[自行部署服务器和门户](https://termiport.com/zh/docs/server.html)。
 
 ## 安全与同步
