@@ -2,6 +2,12 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md) · [简体中文说明](README.zh.md)
 
+## 26.12.25.133
+
+- 在 macOS 上，按住 ⌘Q 一秒即可退出应用，按住 ⌘W 一秒即可关闭当前标签页。在 Settings → General 中可分别选择长按、请求确认或立即执行。
+- 在 macOS、Windows 和 Android 上安装更新前，TermiPort 会提醒你所有会话都将关闭，并要求确认。默认选中“取消”。
+- 支持从 mRemoteNG XML 文件导入 SSH 连接，从 WinSCP INI 文件导入 SFTP 站点。Windows 用户还可以直接从注册表导入 PuTTY 和 KiTTY 会话。
+
 ## 26.12.24.132
 
 - 在“关于 TermiPort”中可查看隐私政策和删除同步账号的说明。
