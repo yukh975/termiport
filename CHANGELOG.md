@@ -6,6 +6,13 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.24.132
+
+- About TermiPort now links to the privacy policy and instructions for deleting a sync account.
+- Android now asks about notifications before opening the first session. Lock and Disconnect all in the session notification now reach the app.
+- Unlocking an active Android session no longer shows a warning that Android closed it.
+- Returning to an open terminal after switching apps no longer repeats the session history.
+
 ## 26.12.21.131
 
 - Added space between the star and Favourites on the Home screen, in the Favourites heading and in profile forms.
