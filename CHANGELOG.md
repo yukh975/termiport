@@ -6,6 +6,12 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.25.133
+
+- On macOS, hold ⌘Q for one second to quit or ⌘W to close the current tab. In Settings → General, choose hold, confirmation or immediate action for each shortcut.
+- Before installing an update on macOS, Windows or Android, TermiPort asks you to confirm that all sessions will close. Cancel is selected by default.
+- Import SSH connections from mRemoteNG XML and SFTP sites from WinSCP INI. On Windows, import saved PuTTY and KiTTY sessions directly from the registry.
+
 ## 26.12.24.132
 
 - About TermiPort now links to the privacy policy and instructions for deleting a sync account.
