@@ -6,6 +6,17 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.26.134
+
+- Arrange up to four terminals in a workspace, drag the dividers to resize them and save the layout on this device.
+- Send a line to selected SSH sessions after reviewing the recipients. Search terminal output and save encrypted snapshots locally.
+- Fixed the Ctrl+Shift+L vault lock shortcut on Windows.
+- Manage SFTP transfers in Queue. Pause a copy, cancel an individual job or resume an interrupted file after reconnecting to the same host without quitting TermiPort.
+- Compare files byte by byte or sync folders in one direction. Review changes, skip conflicts, keep both versions or replace selected files. Sync never deletes destination-only files.
+- Open an RDP or VNC session full screen on a local display of your choice. View all remote displays together or focus on one. On compatible RDP servers, you can request two side-by-side displays.
+- Send and receive files through a temporary RDP drive. On desktop computers you can also share a folder or drive with read-only access. Sharing ends with the session.
+- Play sound from Windows or xrdp on your device. Audio starts muted and stops when you switch tabs.
+
 ## 26.12.25.133
 
 - On macOS, hold ⌘Q for one second to quit or ⌘W to close the current tab. In Settings → General, choose hold, confirmation or immediate action for each shortcut.
