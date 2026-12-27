@@ -6,6 +6,10 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.27.136
+
+- Home now shows Recent connections below Favourites, including saved serial devices where supported. Settings → General lets you change the default of five profiles or turn history off.
+
 ## 26.12.27.135
 
 - In SSH tools, search Linux processes, inspect systemd services and their journals, and confirm service actions. Manage tunnels across tabs in one window.
