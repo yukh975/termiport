@@ -6,6 +6,12 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.27.135
+
+- In SSH tools, search Linux processes, inspect systemd services and their journals, and confirm service actions. Manage tunnels across tabs in one window.
+- Compare two remote UTF-8 files over SFTP. Edit configurations and scripts with syntax highlighting, a private backup and a conflict check before replacement.
+- On Android, the active search field in SSH tools stays above the keyboard when you rotate the screen.
+
 ## 26.12.26.134
 
 - Arrange up to four terminals in a workspace, drag the dividers to resize them and save the layout on this device.
