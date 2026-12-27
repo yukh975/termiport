@@ -2,6 +2,10 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md) · [简体中文说明](README.zh.md)
 
+## 26.12.27.136
+
+- Home 页的 Favourites 下方现在会显示 Recent connections。在支持串口的平台上，列表也包含已保存的串口配置。可在 Settings → General 中调整默认显示的 5 个配置或关闭历史记录。
+
 ## 26.12.27.135
 
 - 在 SSH tools 中搜索 Linux 进程，查看 systemd 服务和日志，确认后管理服务，并集中管理当前窗口各标签页的隧道。
