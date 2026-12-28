@@ -6,6 +6,12 @@ All notable changes to TermiPort, newest first. Format based on
 
 🇷🇺 [Версия на русском](CHANGELOG.ru.md) · [简体中文](CHANGELOG.zh.md)
 
+## 26.12.28.137
+
+- On macOS, holding ⌘Q or ⌘W now waits for you to release Q or W before quitting or closing the current tab. This prevents a held shortcut from closing another window or app.
+- Local Terminal no longer connects to the TermiPort agent by default. This prevents SSH from trying vault keys before asking for a password. To use those keys again, enable **Settings → Agent → Set SSH_AUTH_SOCK in local tabs** and open a new tab.
+- On a first SSH or SFTP connection, verify the server fingerprint and select **Use the saved password** to sign in without retyping the password from the host editor. This option is unavailable if the server key changes.
+
 ## 26.12.27.136
 
 - Home now shows Recent connections below Favourites, including saved serial devices where supported. Settings → General lets you change the default of five profiles or turn history off.
