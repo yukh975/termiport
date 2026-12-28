@@ -2,6 +2,12 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md) · [简体中文说明](README.zh.md)
 
+## 26.12.28.137
+
+- 在 Mac 上长按 ⌘Q 或 ⌘W 后，松开 Q 或 W 才会退出应用或关闭当前标签页，避免误关下一个窗口或应用。
+- 本地终端默认不再连接 TermiPort 代理，避免 SSH 在提示输入密码前逐个尝试保管库中的密钥。要重新使用这些密钥，请启用 **Settings → Agent → Set SSH_AUTH_SOCK in local tabs**，然后新建标签页。
+- 首次通过 SSH 或 SFTP 连接时，核对服务器指纹后可勾选 **Use the saved password**，无需再次输入主机配置中保存的密码。服务器密钥变更时，此选项不可用。
+
 ## 26.12.27.136
 
 - Home 页的 Favourites 下方现在会显示 Recent connections。在支持串口的平台上，列表也包含已保存的串口配置。可在 Settings → General 中调整默认显示的 5 个配置或关闭历史记录。
